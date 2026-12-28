@@ -1,6 +1,6 @@
 # English texts
 
-E1 is applied on `release/4.0.0`. The other groups are proposals only.
+E1 and E2 are applied on `release/4.0.0` (without E2-46, not better than today, and E2-53, no longer in the plugin). E3 is a proposal only.
 
 ## E1. English mistakes (240)
 

@@ -5,7 +5,7 @@ All the 2,779 texts of the interface were read, in English and in French. This b
 | Group | Proposals | File |
 |---|---|---|
 | E1. English mistakes (applied) | 240 | [english.md](english.md) |
-| E2. English wording: unclear, too long, inconsistent, outdated | 69 | [english.md](english.md) |
+| E2. English wording: unclear, too long, inconsistent, outdated (applied) | 69 | [english.md](english.md) |
 | E3. Sentences glued in the code (text and code change) | 9 | [english.md](english.md) |
 | F1. French mistakes and mistranslations | 270 | [french.md](french.md) |
 | F2. French wording and consistency | 106 | [french.md](french.md) |
