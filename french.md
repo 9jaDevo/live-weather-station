@@ -1,6 +1,6 @@
 # French texts
 
-Proposals only, nothing is applied.
+Applied on `release/4.0.0`, except six texts already better since the English review.
 
 ## F1. French mistakes and mistranslations (270)
 
