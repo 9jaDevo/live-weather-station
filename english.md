@@ -1,6 +1,6 @@
 # English texts
 
-Proposals only, nothing is applied.
+E1 is applied on `release/4.0.0`. The other groups are proposals only.
 
 ## E1. English mistakes (240)
 
